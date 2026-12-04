@@ -1,0 +1,30 @@
+name: profile-card
+
+on:
+  schedule:
+    - cron: "23 4 * * *" # once a day
+  push:
+    branches: [master]
+    paths: [tools/**, .github/workflows/profile-card.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/card.mjs
+        env:
+          GH_TOKEN: ${{ secrets.CARDS_TOKEN }}
+      - name: Commit the card if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add card
+          git diff --cached --quiet || (git commit -m "Redraw profile card" && git push)
