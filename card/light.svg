@@ -65,7 +65,7 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <g style="--i:49"><circle cx="787.5" cy="69.5" r="1.1" class="e"/><circle cx="787.5" cy="84.5" r="1.1" class="e"/><circle cx="787.5" cy="99.5" r="2.9" class="d"/><circle cx="787.5" cy="114.5" r="4.6" class="d"/><circle cx="787.5" cy="129.5" r="5.6" class="d"/><circle cx="787.5" cy="144.5" r="6.4" class="d"/><circle cx="787.5" cy="159.5" r="1.1" class="e"/></g>
 <g style="--i:50"><circle cx="802.5" cy="69.5" r="1.1" class="e"/><circle cx="802.5" cy="84.5" r="3.4" class="d"/><circle cx="802.5" cy="99.5" r="3.7" class="d"/><circle cx="802.5" cy="114.5" r="4.3" class="d"/><circle cx="802.5" cy="129.5" r="5.4" class="d"/><circle cx="802.5" cy="144.5" r="5.6" class="d"/><circle cx="802.5" cy="159.5" r="2.9" class="d"/></g>
 <g style="--i:51"><circle cx="817.5" cy="69.5" r="3.4" class="d"/><circle cx="817.5" cy="84.5" r="6.4" class="d"/><circle cx="817.5" cy="99.5" r="6.1" class="d"/><circle cx="817.5" cy="114.5" r="5.8" class="d"/><circle cx="817.5" cy="129.5" r="5.8" class="d"/><circle cx="817.5" cy="144.5" r="5.6" class="d"/><circle cx="817.5" cy="159.5" r="1.1" class="e"/></g>
-<g style="--i:52"><circle cx="832.5" cy="69.5" r="1.1" class="e"/><circle cx="832.5" cy="84.5" r="4.3" class="d"/><circle cx="832.5" cy="99.5" r="5.6" class="d"/><circle cx="832.5" cy="114.5" r="6.4" class="d"/><circle cx="832.5" cy="129.5" r="6.1" class="d"/><circle cx="832.5" cy="144.5" r="2.9" class="d"/></g>
+<g style="--i:52"><circle cx="832.5" cy="69.5" r="1.1" class="e"/><circle cx="832.5" cy="84.5" r="4.3" class="d"/><circle cx="832.5" cy="99.5" r="5.6" class="d"/><circle cx="832.5" cy="114.5" r="6.4" class="d"/><circle cx="832.5" cy="129.5" r="6.1" class="d"/><circle cx="832.5" cy="144.5" r="2.9" class="d"/><circle cx="832.5" cy="159.5" r="1.1" class="e"/></g>
 <text x="47" y="185" class="l" textLength="24">dec</text>
 <text x="92" y="185" class="l" textLength="24">jan</text>
 <text x="167" y="185" class="l" textLength="24">feb</text>
@@ -313,7 +313,7 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <text x="448" y="463" class="i" textLength="88">in the open</text>
 <text x="448" y="493" textLength="272">rank among openreplay contributors</text><text x="728" y="493" class="f" textLength="40">.....</text><text x="840" y="493" class="i" text-anchor="end" textLength="64">#2 of 81</text>
 <text x="448" y="515" textLength="256">commits to openreplay/openreplay</text><text x="712" y="515" class="f" textLength="80">..........</text><text x="840" y="515" class="i" text-anchor="end" textLength="40">2,880</text>
-<text x="448" y="537" textLength="272">tracker installs from npm, a month</text><text x="728" y="537" class="f" textLength="64">........</text><text x="840" y="537" class="i" text-anchor="end" textLength="40">1.92M</text>
+<text x="448" y="537" textLength="272">tracker installs from npm, a month</text><text x="728" y="537" class="f" textLength="64">........</text><text x="840" y="537" class="i" text-anchor="end" textLength="40">1.93M</text>
 <text x="448" y="559" textLength="224">stars on my own repositories</text><text x="680" y="559" class="f" textLength="136">.................</text><text x="840" y="559" class="i" text-anchor="end" textLength="16">49</text>
 <text x="448" y="581" textLength="72">followers</text><text x="528" y="581" class="f" textLength="288">....................................</text><text x="840" y="581" class="i" text-anchor="end" textLength="16">21</text>
 </svg>
