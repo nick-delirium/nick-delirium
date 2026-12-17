@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 614" width="840" height="614" role="img" aria-labelledby="t">
-<title id="t">nick-delirium on GitHub: 1,103 contributions in the last year</title>
+<title id="t">nick-delirium on GitHub: 1,105 contributions in the last year</title>
 <style>
 text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;fill:#8d939c}
 .n{font-size:24px;font-weight:600;letter-spacing:-.02em;fill:#e9e6df}
@@ -65,7 +65,7 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <g style="--i:49"><circle cx="787.5" cy="69.5" r="1.1" class="e"/><circle cx="787.5" cy="84.5" r="3.4" class="d"/><circle cx="787.5" cy="99.5" r="3.8" class="d"/><circle cx="787.5" cy="114.5" r="4.4" class="d"/><circle cx="787.5" cy="129.5" r="5.5" class="d"/><circle cx="787.5" cy="144.5" r="5.7" class="d"/><circle cx="787.5" cy="159.5" r="2.9" class="d"/></g>
 <g style="--i:50"><circle cx="802.5" cy="69.5" r="3.4" class="d"/><circle cx="802.5" cy="84.5" r="6.4" class="d"/><circle cx="802.5" cy="99.5" r="6.2" class="d"/><circle cx="802.5" cy="114.5" r="5.9" class="d"/><circle cx="802.5" cy="129.5" r="5.9" class="d"/><circle cx="802.5" cy="144.5" r="5.7" class="d"/><circle cx="802.5" cy="159.5" r="1.1" class="e"/></g>
 <g style="--i:51"><circle cx="817.5" cy="69.5" r="1.1" class="e"/><circle cx="817.5" cy="84.5" r="4.4" class="d"/><circle cx="817.5" cy="99.5" r="5.7" class="d"/><circle cx="817.5" cy="114.5" r="6.4" class="d"/><circle cx="817.5" cy="129.5" r="6.2" class="d"/><circle cx="817.5" cy="144.5" r="2.9" class="d"/><circle cx="817.5" cy="159.5" r="1.1" class="e"/></g>
-<g style="--i:52"><circle cx="832.5" cy="69.5" r="3.4" class="d"/><circle cx="832.5" cy="84.5" r="1.1" class="e"/><circle cx="832.5" cy="99.5" r="4.7" class="d"/><circle cx="832.5" cy="114.5" r="4.1" class="d"/></g>
+<g style="--i:52"><circle cx="832.5" cy="69.5" r="3.4" class="d"/><circle cx="832.5" cy="84.5" r="1.1" class="e"/><circle cx="832.5" cy="99.5" r="4.7" class="d"/><circle cx="832.5" cy="114.5" r="4.1" class="d"/><circle cx="832.5" cy="129.5" r="3.4" class="d"/></g>
 <text x="47" y="185" class="l" textLength="24">dec</text>
 <text x="152" y="185" class="l" textLength="24">feb</text>
 <text x="212" y="185" class="l" textLength="24">mar</text>
@@ -79,11 +79,11 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <text x="737" y="185" class="l" textLength="24">nov</text>
 <text x="797" y="185" class="l" textLength="24">dec</text>
 </g>
-<text x="0" y="219" class="b" textLength="40">1,103</text><text x="48" y="219" textLength="240">contributions in the last year</text>
+<text x="0" y="219" class="b" textLength="40">1,105</text><text x="48" y="219" textLength="240">contributions in the last year</text>
 <text x="512" y="219" textLength="112">longest streak</text><text x="632" y="219" class="i" textLength="56">12 days</text><text x="728" y="219" textLength="88">busiest day</text><text x="824" y="219" class="i" textLength="16">34</text>
 <text x="0" y="277" class="i" textLength="112">last 12 months</text>
 <text x="0" y="307" textLength="56">commits</text><text x="64" y="307" class="f" textLength="296">.....................................</text><text x="392" y="307" class="i" text-anchor="end" textLength="24">850</text>
-<text x="0" y="329" textLength="104">pull requests</text><text x="112" y="329" class="f" textLength="248">...............................</text><text x="392" y="329" class="i" text-anchor="end" textLength="24">219</text>
+<text x="0" y="329" textLength="104">pull requests</text><text x="112" y="329" class="f" textLength="248">...............................</text><text x="392" y="329" class="i" text-anchor="end" textLength="24">221</text>
 <text x="0" y="351" textLength="56">reviews</text><text x="64" y="351" class="f" textLength="304">......................................</text><text x="392" y="351" class="i" text-anchor="end" textLength="16">22</text>
 <text x="0" y="373" textLength="48">issues</text><text x="56" y="373" class="f" textLength="320">........................................</text><text x="392" y="373" class="i" text-anchor="end" textLength="8">3</text>
 <text x="0" y="395" textLength="184">in private repositories</text><text x="192" y="395" class="f" textLength="184">.......................</text><text x="392" y="395" class="i" text-anchor="end" textLength="8">0</text>
@@ -264,7 +264,7 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <text x="660" y="416" class="l" textLength="16">12</text>
 <text x="750" y="416" class="l" textLength="16">18</text>
 <text x="0" y="463" class="i" textLength="176">contributions per year</text>
-<text x="264" y="463" class="i" textLength="40">7,907</text><text x="312" y="463" textLength="80">since 2016</text>
+<text x="264" y="463" class="i" textLength="40">7,909</text><text x="312" y="463" textLength="80">since 2016</text>
 <line x1="2.5" x2="2.5" y1="581.5" y2="581.5" class="c"/>
 <text x="2" y="602" class="l" textLength="16">16</text>
 <line x1="39.7" x2="39.7" y1="581.5" y2="581.5" class="c"/>
