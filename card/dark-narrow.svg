@@ -70,7 +70,7 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <g style="--i:49"><circle cx="326.7" cy="214.9" r="1.1" class="e"/><circle cx="326.7" cy="229.4" r="4.3" class="d"/><circle cx="326.7" cy="243.9" r="6.2" class="d"/><circle cx="326.7" cy="258.4" r="6.2" class="d"/><circle cx="326.7" cy="273" r="6.2" class="d"/><circle cx="326.7" cy="287.5" r="2.7" class="d"/><circle cx="326.7" cy="302" r="1.1" class="e"/></g>
 <g style="--i:50"><circle cx="341.2" cy="214.9" r="3.1" class="d"/><circle cx="341.2" cy="229.4" r="1.1" class="e"/><circle cx="341.2" cy="243.9" r="4.5" class="d"/><circle cx="341.2" cy="258.4" r="4.1" class="d"/><circle cx="341.2" cy="273" r="6.2" class="d"/><circle cx="341.2" cy="287.5" r="5" class="d"/><circle cx="341.2" cy="302" r="1.1" class="e"/></g>
 <g style="--i:51"><circle cx="355.7" cy="214.9" r="1.1" class="e"/><circle cx="355.7" cy="229.4" r="3.1" class="d"/><circle cx="355.7" cy="243.9" r="4.1" class="d"/><circle cx="355.7" cy="258.4" r="3.4" class="d"/><circle cx="355.7" cy="273" r="5.5" class="d"/><circle cx="355.7" cy="287.5" r="3.4" class="d"/><circle cx="355.7" cy="302" r="2.7" class="d"/></g>
-<g style="--i:52"><circle cx="370.2" cy="214.9" r="5.1" class="d"/><circle cx="370.2" cy="229.4" r="2.7" class="d"/><circle cx="370.2" cy="243.9" r="3.1" class="d"/></g>
+<g style="--i:52"><circle cx="370.2" cy="214.9" r="5.1" class="d"/><circle cx="370.2" cy="229.4" r="2.7" class="d"/><circle cx="370.2" cy="243.9" r="3.1" class="d"/><circle cx="370.2" cy="258.4" r="1.1" class="e"/></g>
 <text x="45.6" y="327.25925925925924" class="l" textLength="24">aug</text>
 <text x="118.1" y="327.25925925925924" class="l" textLength="24">sep</text>
 <text x="176.2" y="327.25925925925924" class="l" textLength="24">oct</text>
@@ -87,7 +87,7 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <text x="0" y="537.2592592592592" textLength="48">issues</text><text x="56" y="537.2592592592592" class="f" textLength="320">........................................</text><text x="392" y="537.2592592592592" class="i" text-anchor="end" textLength="8">2</text>
 <text x="0" y="559.2592592592592" textLength="184">in private repositories</text><text x="192" y="559.2592592592592" class="f" textLength="184">.......................</text><text x="392" y="559.2592592592592" class="i" text-anchor="end" textLength="8">0</text>
 <text x="0" y="581.2592592592592" textLength="200">repositories committed to</text><text x="208" y="581.2592592592592" class="f" textLength="160">....................</text><text x="392" y="581.2592592592592" class="i" text-anchor="end" textLength="16">21</text>
-<text x="0" y="637.2592592592592" class="i" textLength="240">commit hours, last 740 commits</text>
+<text x="0" y="637.2592592592592" class="i" textLength="240">commit hours, last 745 commits</text>
 <text x="264" y="637.2592592592592" textLength="80">busiest at</text><text x="352" y="637.2592592592592" class="i" textLength="40">15:00</text>
 <text x="0" y="680.2592592592592" class="l" textLength="24">mon</text><text x="0" y="710.2592592592592" class="l" textLength="24">wed</text><text x="0" y="740.2592592592592" class="l" textLength="24">fri</text>
 <circle cx="39.5" cy="660.8" r="1.1" class="e"/>
@@ -155,7 +155,7 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <circle cx="249.5" cy="690.8" r="5.1" class="s"/>
 <circle cx="264.5" cy="690.8" r="6.1" class="s"/>
 <circle cx="279.5" cy="690.8" r="5.9" class="s"/>
-<circle cx="294.5" cy="690.8" r="4.4" class="s"/>
+<circle cx="294.5" cy="690.8" r="4.5" class="s"/>
 <circle cx="309.5" cy="690.8" r="2.6" class="s"/>
 <circle cx="324.5" cy="690.8" r="1.1" class="e"/>
 <circle cx="339.5" cy="690.8" r="2.6" class="s"/>
@@ -201,8 +201,8 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <circle cx="219.5" cy="720.8" r="4.8" class="s"/>
 <circle cx="234.5" cy="720.8" r="4.5" class="s"/>
 <circle cx="249.5" cy="720.8" r="6.1" class="s"/>
-<circle cx="264.5" cy="720.8" r="6.1" class="s"/>
-<circle cx="279.5" cy="720.8" r="4.6" class="s"/>
+<circle cx="264.5" cy="720.8" r="6.2" class="s"/>
+<circle cx="279.5" cy="720.8" r="4.8" class="s"/>
 <circle cx="294.5" cy="720.8" r="6.1" class="s"/>
 <circle cx="309.5" cy="720.8" r="3.2" class="s"/>
 <circle cx="324.5" cy="720.8" r="1.1" class="e"/>
@@ -311,7 +311,7 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <text x="0" y="1027.2592592592591" class="i" textLength="88">in the open</text>
 <text x="0" y="1057.2592592592591" textLength="272">rank among openreplay contributors</text><text x="280" y="1057.2592592592591" class="f" textLength="40">.....</text><text x="392" y="1057.2592592592591" class="i" text-anchor="end" textLength="64">#2 of 84</text>
 <text x="0" y="1079.2592592592591" textLength="256">commits to openreplay/openreplay</text><text x="264" y="1079.2592592592591" class="f" textLength="80">..........</text><text x="392" y="1079.2592592592591" class="i" text-anchor="end" textLength="40">3,125</text>
-<text x="0" y="1101.2592592592591" textLength="272">tracker installs from npm, a month</text><text x="280" y="1101.2592592592591" class="f" textLength="64">........</text><text x="392" y="1101.2592592592591" class="i" text-anchor="end" textLength="40">2.16M</text>
+<text x="0" y="1101.2592592592591" textLength="272">tracker installs from npm, a month</text><text x="280" y="1101.2592592592591" class="f" textLength="64">........</text><text x="392" y="1101.2592592592591" class="i" text-anchor="end" textLength="40">2.22M</text>
 <text x="0" y="1123.2592592592591" textLength="224">stars on my own repositories</text><text x="232" y="1123.2592592592591" class="f" textLength="136">.................</text><text x="392" y="1123.2592592592591" class="i" text-anchor="end" textLength="16">49</text>
 <text x="0" y="1145.2592592592591" textLength="72">followers</text><text x="80" y="1145.2592592592591" class="f" textLength="288">....................................</text><text x="392" y="1145.2592592592591" class="i" text-anchor="end" textLength="16">21</text>
 </svg>
