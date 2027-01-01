@@ -70,7 +70,7 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <g style="--i:49"><circle cx="326.7" cy="214.9" r="1.1" class="e"/><circle cx="326.7" cy="229.4" r="4.3" class="d"/><circle cx="326.7" cy="243.9" r="6.2" class="d"/><circle cx="326.7" cy="258.4" r="6.2" class="d"/><circle cx="326.7" cy="273" r="6.2" class="d"/><circle cx="326.7" cy="287.5" r="2.7" class="d"/><circle cx="326.7" cy="302" r="1.1" class="e"/></g>
 <g style="--i:50"><circle cx="341.2" cy="214.9" r="3.1" class="d"/><circle cx="341.2" cy="229.4" r="1.1" class="e"/><circle cx="341.2" cy="243.9" r="4.5" class="d"/><circle cx="341.2" cy="258.4" r="4.1" class="d"/><circle cx="341.2" cy="273" r="6.2" class="d"/><circle cx="341.2" cy="287.5" r="5" class="d"/><circle cx="341.2" cy="302" r="1.1" class="e"/></g>
 <g style="--i:51"><circle cx="355.7" cy="214.9" r="1.1" class="e"/><circle cx="355.7" cy="229.4" r="3.1" class="d"/><circle cx="355.7" cy="243.9" r="4.1" class="d"/><circle cx="355.7" cy="258.4" r="3.4" class="d"/><circle cx="355.7" cy="273" r="5.5" class="d"/><circle cx="355.7" cy="287.5" r="3.4" class="d"/><circle cx="355.7" cy="302" r="2.7" class="d"/></g>
-<g style="--i:52"><circle cx="370.2" cy="214.9" r="5.1" class="d"/><circle cx="370.2" cy="229.4" r="2.7" class="d"/><circle cx="370.2" cy="243.9" r="3.1" class="d"/><circle cx="370.2" cy="258.4" r="1.1" class="e"/><circle cx="370.2" cy="273" r="1.1" class="e"/></g>
+<g style="--i:52"><circle cx="370.2" cy="214.9" r="5.1" class="d"/><circle cx="370.2" cy="229.4" r="2.7" class="d"/><circle cx="370.2" cy="243.9" r="3.1" class="d"/><circle cx="370.2" cy="258.4" r="1.1" class="e"/><circle cx="370.2" cy="273" r="1.1" class="e"/><circle cx="370.2" cy="287.5" r="1.1" class="e"/></g>
 <text x="45.6" y="327.25925925925924" class="l" textLength="24">aug</text>
 <text x="118.1" y="327.25925925925924" class="l" textLength="24">sep</text>
 <text x="176.2" y="327.25925925925924" class="l" textLength="24">oct</text>
@@ -87,7 +87,7 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <text x="0" y="537.2592592592592" textLength="48">issues</text><text x="56" y="537.2592592592592" class="f" textLength="320">........................................</text><text x="392" y="537.2592592592592" class="i" text-anchor="end" textLength="8">2</text>
 <text x="0" y="559.2592592592592" textLength="184">in private repositories</text><text x="192" y="559.2592592592592" class="f" textLength="184">.......................</text><text x="392" y="559.2592592592592" class="i" text-anchor="end" textLength="8">0</text>
 <text x="0" y="581.2592592592592" textLength="200">repositories committed to</text><text x="208" y="581.2592592592592" class="f" textLength="160">....................</text><text x="392" y="581.2592592592592" class="i" text-anchor="end" textLength="16">21</text>
-<text x="0" y="637.2592592592592" class="i" textLength="240">commit hours, last 740 commits</text>
+<text x="0" y="637.2592592592592" class="i" textLength="240">commit hours, last 718 commits</text>
 <text x="264" y="637.2592592592592" textLength="80">busiest at</text><text x="352" y="637.2592592592592" class="i" textLength="40">15:00</text>
 <text x="0" y="680.2592592592592" class="l" textLength="24">mon</text><text x="0" y="710.2592592592592" class="l" textLength="24">wed</text><text x="0" y="740.2592592592592" class="l" textLength="24">fri</text>
 <circle cx="39.5" cy="660.8" r="1.1" class="e"/>
@@ -125,13 +125,13 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <circle cx="159.5" cy="675.8" r="3" class="s"/>
 <circle cx="174.5" cy="675.8" r="4" class="s"/>
 <circle cx="189.5" cy="675.8" r="4" class="s"/>
-<circle cx="204.5" cy="675.8" r="4.6" class="s"/>
+<circle cx="204.5" cy="675.8" r="4.4" class="s"/>
 <circle cx="219.5" cy="675.8" r="3.7" class="s"/>
-<circle cx="234.5" cy="675.8" r="4.8" class="s"/>
+<circle cx="234.5" cy="675.8" r="4.6" class="s"/>
 <circle cx="249.5" cy="675.8" r="4.8" class="s"/>
 <circle cx="264.5" cy="675.8" r="6.4" class="s"/>
-<circle cx="279.5" cy="675.8" r="6" class="s"/>
-<circle cx="294.5" cy="675.8" r="4.8" class="s"/>
+<circle cx="279.5" cy="675.8" r="5.9" class="s"/>
+<circle cx="294.5" cy="675.8" r="4.6" class="s"/>
 <circle cx="309.5" cy="675.8" r="2.6" class="s"/>
 <circle cx="324.5" cy="675.8" r="1.1" class="e"/>
 <circle cx="339.5" cy="675.8" r="1.1" class="e"/>
@@ -149,13 +149,13 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <circle cx="159.5" cy="690.8" r="2.6" class="s"/>
 <circle cx="174.5" cy="690.8" r="4.9" class="s"/>
 <circle cx="189.5" cy="690.8" r="5.3" class="s"/>
-<circle cx="204.5" cy="690.8" r="4.4" class="s"/>
+<circle cx="204.5" cy="690.8" r="4.2" class="s"/>
 <circle cx="219.5" cy="690.8" r="4.6" class="s"/>
 <circle cx="234.5" cy="690.8" r="5.8" class="s"/>
 <circle cx="249.5" cy="690.8" r="5.1" class="s"/>
 <circle cx="264.5" cy="690.8" r="6.1" class="s"/>
 <circle cx="279.5" cy="690.8" r="5.9" class="s"/>
-<circle cx="294.5" cy="690.8" r="4.4" class="s"/>
+<circle cx="294.5" cy="690.8" r="4.5" class="s"/>
 <circle cx="309.5" cy="690.8" r="2.6" class="s"/>
 <circle cx="324.5" cy="690.8" r="1.1" class="e"/>
 <circle cx="339.5" cy="690.8" r="2.6" class="s"/>
@@ -174,7 +174,7 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <circle cx="174.5" cy="705.8" r="4.9" class="s"/>
 <circle cx="189.5" cy="705.8" r="4.9" class="s"/>
 <circle cx="204.5" cy="705.8" r="4.2" class="s"/>
-<circle cx="219.5" cy="705.8" r="3.7" class="s"/>
+<circle cx="219.5" cy="705.8" r="3.5" class="s"/>
 <circle cx="234.5" cy="705.8" r="4.9" class="s"/>
 <circle cx="249.5" cy="705.8" r="3.5" class="s"/>
 <circle cx="264.5" cy="705.8" r="5.1" class="s"/>
@@ -198,12 +198,12 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <circle cx="174.5" cy="720.8" r="5.6" class="s"/>
 <circle cx="189.5" cy="720.8" r="6.1" class="s"/>
 <circle cx="204.5" cy="720.8" r="6.1" class="s"/>
-<circle cx="219.5" cy="720.8" r="4.8" class="s"/>
-<circle cx="234.5" cy="720.8" r="4.5" class="s"/>
-<circle cx="249.5" cy="720.8" r="6.1" class="s"/>
-<circle cx="264.5" cy="720.8" r="6.1" class="s"/>
+<circle cx="219.5" cy="720.8" r="4.6" class="s"/>
+<circle cx="234.5" cy="720.8" r="4.4" class="s"/>
+<circle cx="249.5" cy="720.8" r="6.2" class="s"/>
+<circle cx="264.5" cy="720.8" r="6" class="s"/>
 <circle cx="279.5" cy="720.8" r="4.6" class="s"/>
-<circle cx="294.5" cy="720.8" r="6.1" class="s"/>
+<circle cx="294.5" cy="720.8" r="6" class="s"/>
 <circle cx="309.5" cy="720.8" r="3.2" class="s"/>
 <circle cx="324.5" cy="720.8" r="1.1" class="e"/>
 <circle cx="339.5" cy="720.8" r="1.1" class="e"/>
@@ -219,16 +219,16 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <circle cx="129.5" cy="735.8" r="1.1" class="e"/>
 <circle cx="144.5" cy="735.8" r="1.1" class="e"/>
 <circle cx="159.5" cy="735.8" r="1.1" class="e"/>
-<circle cx="174.5" cy="735.8" r="4.2" class="s"/>
+<circle cx="174.5" cy="735.8" r="4" class="s"/>
 <circle cx="189.5" cy="735.8" r="4.4" class="s"/>
 <circle cx="204.5" cy="735.8" r="6.2" class="s"/>
 <circle cx="219.5" cy="735.8" r="4.6" class="s"/>
 <circle cx="234.5" cy="735.8" r="4.4" class="s"/>
 <circle cx="249.5" cy="735.8" r="4.8" class="s"/>
 <circle cx="264.5" cy="735.8" r="5.1" class="s"/>
-<circle cx="279.5" cy="735.8" r="6.1" class="s"/>
-<circle cx="294.5" cy="735.8" r="6" class="s"/>
-<circle cx="309.5" cy="735.8" r="4" class="s"/>
+<circle cx="279.5" cy="735.8" r="6" class="s"/>
+<circle cx="294.5" cy="735.8" r="5.7" class="s"/>
+<circle cx="309.5" cy="735.8" r="3.2" class="s"/>
 <circle cx="324.5" cy="735.8" r="1.1" class="e"/>
 <circle cx="339.5" cy="735.8" r="1.1" class="e"/>
 <circle cx="354.5" cy="735.8" r="1.1" class="e"/>
@@ -266,52 +266,53 @@ text{font:13.3px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <text x="264" y="832.2592592592592" class="i" textLength="40">8,234</text><text x="312" y="832.2592592592592" textLength="80">since 2016</text>
 <line x1="2.5" x2="2.5" y1="950.8" y2="950.7" class="c"/>
 <text x="2" y="971.2592592592592" class="l" textLength="16">16</text>
-<line x1="39.7" x2="39.7" y1="950.8" y2="950.7" class="c"/>
-<text x="39.2" y="971.2592592592592" class="l" textLength="16">17</text>
-<line x1="76.9" x2="76.9" y1="950.8" y2="945.7" class="c"/>
-<line x1="81.9" x2="81.9" y1="950.8" y2="945.7" class="c"/>
-<line x1="86.9" x2="86.9" y1="950.8" y2="945.7" class="c"/>
-<line x1="91.9" x2="91.9" y1="950.8" y2="950.7" class="c"/>
-<text x="76.4" y="971.2592592592592" class="l" textLength="16">18</text>
-<line x1="114.1" x2="114.1" y1="950.8" y2="935.7" class="c"/>
-<line x1="119.1" x2="119.1" y1="950.8" y2="940.7" class="c"/>
-<line x1="124.1" x2="124.1" y1="950.8" y2="940.7" class="c"/>
-<line x1="129.1" x2="129.1" y1="950.8" y2="940.7" class="c"/>
-<text x="113.6" y="971.2592592592592" class="l" textLength="16">19</text>
-<line x1="151.3" x2="151.3" y1="950.8" y2="950.7" class="c"/>
-<text x="150.8" y="971.2592592592592" class="l" textLength="16">20</text>
-<line x1="188.5" x2="188.5" y1="950.8" y2="950.7" class="c"/>
-<line x1="193.5" x2="193.5" y1="950.8" y2="950.7" class="c"/>
-<text x="188" y="971.2592592592592" class="l" textLength="16">21</text>
-<line x1="225.7" x2="225.7" y1="950.8" y2="880.7" class="c"/>
-<line x1="230.7" x2="230.7" y1="950.8" y2="880.7" class="c"/>
-<line x1="235.7" x2="235.7" y1="950.8" y2="885.7" class="c"/>
-<line x1="240.7" x2="240.7" y1="950.8" y2="885.7" class="c"/>
-<text x="225.2" y="971.2592592592592" class="l" textLength="16">22</text>
-<line x1="262.9" x2="262.9" y1="950.8" y2="850.7" class="c"/>
-<line x1="267.9" x2="267.9" y1="950.8" y2="850.7" class="c"/>
-<line x1="272.9" x2="272.9" y1="950.8" y2="850.7" class="c"/>
-<line x1="277.9" x2="277.9" y1="950.8" y2="850.7" class="c"/>
-<text x="262.4" y="971.2592592592592" class="l" textLength="16">23</text>
-<line x1="300.1" x2="300.1" y1="950.8" y2="850.7" class="c"/>
-<line x1="305.1" x2="305.1" y1="950.8" y2="850.7" class="c"/>
-<line x1="310.1" x2="310.1" y1="950.8" y2="855.7" class="c"/>
-<line x1="315.1" x2="315.1" y1="950.8" y2="855.7" class="c"/>
-<text x="299.6" y="971.2592592592592" class="l" textLength="16">24</text>
-<line x1="337.3" x2="337.3" y1="950.8" y2="860.7" class="c"/>
-<line x1="342.3" x2="342.3" y1="950.8" y2="860.7" class="c"/>
-<line x1="347.3" x2="347.3" y1="950.8" y2="860.7" class="c"/>
-<line x1="352.3" x2="352.3" y1="950.8" y2="865.7" class="c"/>
-<text x="336.8" y="971.2592592592592" class="l" textLength="16">25</text>
-<line x1="374.5" x2="374.5" y1="950.8" y2="875.7" class="c"/>
-<line x1="379.5" x2="379.5" y1="950.8" y2="875.7" class="c"/>
-<line x1="384.5" x2="384.5" y1="950.8" y2="875.7" class="c"/>
-<line x1="389.5" x2="389.5" y1="950.8" y2="875.7" class="c"/>
-<text x="374" y="971.2592592592592" textLength="16">26</text>
+<line x1="36.3" x2="36.3" y1="950.8" y2="950.7" class="c"/>
+<text x="35.8" y="971.2592592592592" class="l" textLength="16">17</text>
+<line x1="70.1" x2="70.1" y1="950.8" y2="945.7" class="c"/>
+<line x1="75.1" x2="75.1" y1="950.8" y2="945.7" class="c"/>
+<line x1="80.1" x2="80.1" y1="950.8" y2="945.7" class="c"/>
+<line x1="85.1" x2="85.1" y1="950.8" y2="950.7" class="c"/>
+<text x="69.6" y="971.2592592592592" class="l" textLength="16">18</text>
+<line x1="104" x2="104" y1="950.8" y2="935.7" class="c"/>
+<line x1="109" x2="109" y1="950.8" y2="940.7" class="c"/>
+<line x1="114" x2="114" y1="950.8" y2="940.7" class="c"/>
+<line x1="119" x2="119" y1="950.8" y2="940.7" class="c"/>
+<text x="103.5" y="971.2592592592592" class="l" textLength="16">19</text>
+<line x1="137.8" x2="137.8" y1="950.8" y2="950.7" class="c"/>
+<text x="137.3" y="971.2592592592592" class="l" textLength="16">20</text>
+<line x1="171.6" x2="171.6" y1="950.8" y2="950.7" class="c"/>
+<line x1="176.6" x2="176.6" y1="950.8" y2="950.7" class="c"/>
+<text x="171.1" y="971.2592592592592" class="l" textLength="16">21</text>
+<line x1="205.4" x2="205.4" y1="950.8" y2="880.7" class="c"/>
+<line x1="210.4" x2="210.4" y1="950.8" y2="880.7" class="c"/>
+<line x1="215.4" x2="215.4" y1="950.8" y2="885.7" class="c"/>
+<line x1="220.4" x2="220.4" y1="950.8" y2="885.7" class="c"/>
+<text x="204.9" y="971.2592592592592" class="l" textLength="16">22</text>
+<line x1="239.2" x2="239.2" y1="950.8" y2="850.7" class="c"/>
+<line x1="244.2" x2="244.2" y1="950.8" y2="850.7" class="c"/>
+<line x1="249.2" x2="249.2" y1="950.8" y2="850.7" class="c"/>
+<line x1="254.2" x2="254.2" y1="950.8" y2="850.7" class="c"/>
+<text x="238.7" y="971.2592592592592" class="l" textLength="16">23</text>
+<line x1="273" x2="273" y1="950.8" y2="850.7" class="c"/>
+<line x1="278" x2="278" y1="950.8" y2="850.7" class="c"/>
+<line x1="283" x2="283" y1="950.8" y2="855.7" class="c"/>
+<line x1="288" x2="288" y1="950.8" y2="855.7" class="c"/>
+<text x="272.5" y="971.2592592592592" class="l" textLength="16">24</text>
+<line x1="306.9" x2="306.9" y1="950.8" y2="860.7" class="c"/>
+<line x1="311.9" x2="311.9" y1="950.8" y2="860.7" class="c"/>
+<line x1="316.9" x2="316.9" y1="950.8" y2="860.7" class="c"/>
+<line x1="321.9" x2="321.9" y1="950.8" y2="865.7" class="c"/>
+<text x="306.4" y="971.2592592592592" class="l" textLength="16">25</text>
+<line x1="340.7" x2="340.7" y1="950.8" y2="875.7" class="c"/>
+<line x1="345.7" x2="345.7" y1="950.8" y2="875.7" class="c"/>
+<line x1="350.7" x2="350.7" y1="950.8" y2="875.7" class="c"/>
+<line x1="355.7" x2="355.7" y1="950.8" y2="875.7" class="c"/>
+<text x="340.2" y="971.2592592592592" class="l" textLength="16">26</text>
+<text x="374" y="971.2592592592592" textLength="16">27</text>
 <text x="0" y="1027.2592592592591" class="i" textLength="88">in the open</text>
 <text x="0" y="1057.2592592592591" textLength="272">rank among openreplay contributors</text><text x="280" y="1057.2592592592591" class="f" textLength="40">.....</text><text x="392" y="1057.2592592592591" class="i" text-anchor="end" textLength="64">#2 of 84</text>
 <text x="0" y="1079.2592592592591" textLength="256">commits to openreplay/openreplay</text><text x="264" y="1079.2592592592591" class="f" textLength="80">..........</text><text x="392" y="1079.2592592592591" class="i" text-anchor="end" textLength="40">3,125</text>
-<text x="0" y="1101.2592592592591" textLength="272">tracker installs from npm, a month</text><text x="280" y="1101.2592592592591" class="f" textLength="64">........</text><text x="392" y="1101.2592592592591" class="i" text-anchor="end" textLength="40">2.23M</text>
+<text x="0" y="1101.2592592592591" textLength="272">tracker installs from npm, a month</text><text x="280" y="1101.2592592592591" class="f" textLength="64">........</text><text x="392" y="1101.2592592592591" class="i" text-anchor="end" textLength="40">2.20M</text>
 <text x="0" y="1123.2592592592591" textLength="224">stars on my own repositories</text><text x="232" y="1123.2592592592591" class="f" textLength="136">.................</text><text x="392" y="1123.2592592592591" class="i" text-anchor="end" textLength="16">49</text>
 <text x="0" y="1145.2592592592591" textLength="72">followers</text><text x="80" y="1145.2592592592591" class="f" textLength="288">....................................</text><text x="392" y="1145.2592592592591" class="i" text-anchor="end" textLength="16">21</text>
 </svg>
